@@ -1,9 +1,1 @@
-# cli-framework-py
-CLI Framework - argument parsing and command routing
-
-Zero-dependency Python CLI tool.
-
-## Usage
-```bash
-python3 cli_framework.py
-```
+# cli-framework-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 cli_framework.py\n```\n
